@@ -1,0 +1,6 @@
+t =(10,20,30,40,50,60,70,80,90,100)
+length=len(t)
+n=int(input("Enter any value: "))
+vinni=t.index(n)
+viin=-(length-vinni)
+print(viin)

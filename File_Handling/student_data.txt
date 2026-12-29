@@ -1,0 +1,8 @@
+name = arpit
+age = 22
+city = katniname = arpit
+age = 22
+city = katni
+name = arpit
+age = 22
+city = katni
